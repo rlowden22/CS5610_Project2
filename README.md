@@ -1,6 +1,9 @@
-# What to Watch
+# What to Watch 
+
 
 Full-stack movie and TV series discovery app built with Node.js, Express 5, MongoDB, and a vanilla JavaScript frontend. Users can browse curated catalogs, authenticate, and manage a personal watchlist that lives in MongoDB.
+
+
 
 **Live site:** https://project2.kushshah.net/
 
